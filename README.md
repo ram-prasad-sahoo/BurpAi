@@ -6,7 +6,7 @@
  
 `🔍 Inspect` · `✏️ Preview` · `🛡️ Protect` · `⚡ Learn`
  
-[✨ Features](#features) · [🚀 Installation](#installation) · [💬 Quick Start](#quick-start) · [🔒 Privacy](#privacy) · [🛠️ Troubleshooting](#troubleshooting) · [🤝 Contributing](#contributing)
+[✨ Features](#features) · [🚀 Installation](#installation) · [💬 Quick Start](#quick-start) · [🔒 Privacy](#privacy) · [🛠️ Troubleshooting](#troubleshooting) · [🤝 Contributing](#contributing) · [⚠️ Disclaimer](#disclaimer)
  
 </div>
  
@@ -114,11 +114,14 @@ Issues and pull requests are welcome. Please include:
  
 Remove credentials, cookies, project files and private traffic before submitting.
  
----
+<a id="disclaimer"></a>
  
-<div align="center">
+## ⚠️ Disclaimer
  
-<sub>BurpAi is an independent project and is not affiliated with PortSwigger.</sub>
+BurpAi is intended for **authorized testing and learning only**. Use it only on applications, systems and data you own or have explicit permission to test.
  
-</div>
+- **Your responsibility:** You are responsible for how you use BurpAi and for following applicable laws, rules and provider terms.
+- **AI output:** Responses may be incomplete or incorrect. Verify them before acting on them.
+- **Data sharing:** Secret masking is best effort. Check what you send to any remote provider.
+- **No affiliation:** BurpAi is an independent project and is not affiliated with PortSwigger.
  
